@@ -12,7 +12,7 @@
 # No systemd, no `beeper targets enable`: the container runs beeper-server in the foreground under
 # tini, as an unprivileged user. All state lives under /data (mount a volume there).
 
-ARG DEBIAN_IMAGE=debian:trixie-slim@sha256:a72b4433de1cf7d6bae0c4cee74d0547f58601a643b3375f070c51600d63b6b2
+ARG DEBIAN_IMAGE=debian:trixie-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 ARG FETCH_IMAGE=buildpack-deps:trixie-curl@sha256:9e486725325568707dbd794ca9b53cffb7ddee2b8ac1b94941ca4d3d8c6e9df9
 
 # ---------------------------------------------------------------------------------------------
